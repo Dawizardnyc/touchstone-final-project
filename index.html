@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="styles.css" />
+  <title>Home - Page</title>
+</head>
+<body>
+  <script src="script.js"></script>
+  <header>
+    <h1>ABC Fitness Studio</h1>
+    <img src="images/logo.png" alt=" client logo" class="logo" />
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="custom.html">Custom Page</a></li>
+    </ul>
+  </nav>
+
+  <hr id="pageline" />
+
+  <section class="welcome">
+    <h2>Welcome!</h2>
+  </section>
+
+  <section class="promo-area">
+    <img src="images/Client2_WaterBottle.png" alt="Water Bottle" class="promo-photo" />
+    <img src="images/Client2_TeeShirt.png" alt="T-Shirt" class="promo-photo" />
+    <img src="images/Client2_YogaMat.png" alt="Yoga Mat" class="promo-photo" />
+    <img src="images/Client2_WaterBottle.png" alt="Water" class="promo-photo" />
+  </section>
+
+  <section class="perk-area">
+    <h3 class="perk-heading">Amazing Deals & Sales...</h3>
+    <div class="perk-images">
+      <img src="images/Client2_GroupPilates.png" alt="Perk 2" class="perk-photo">
+      <img src="images/Client2_GroupYoga.png" alt="Perk 3" class="perk-photo">
+      <img src="images/Client2_IndividualYoga.png" alt="Perk 4" class="perk-photo">
+    </div>
+  </section>
+
+  <section class="shop-wrapper">
+    <div class="shop-section">
+      <div class="shop-box">
+        <img src="images/kickboxing.png" alt="kick boxing" class="shop-photo" />
+        <button class="shop-button">Shop Now</button>
+      </div>
+
+      <div class="category-list">
+        <h3>Shop by Category</h3>
+        <ul>
+          <li>Fitness Gear</li>
+          <li>Apparel</li>
+          <li>Supplements</li>
+          <li>Accessories</li>
+          <li>Gift Cards</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 ABC Fitness Studio</p>
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="custom.html">Custom Page</a></li>
+      </ul>
+    </nav>
+
+    <!-- ✅ Subscribe form with native browser validation rntryyyy -->
+    <div class="subscribe-section">
+      <form onsubmit="return true;">
+        <input type="email" id="subscribeEmail" placeholder="Enter your email" required />
+        <button type="submit" id="subscribeBtn">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>

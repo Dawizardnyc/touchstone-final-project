@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - ABC Fitness Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Cart styles $$$$$$$$$$$$$$$$$$$$$*/
+    #cartPopup {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 320px;
+      max-height: 400px;
+      overflow-y: auto;
+      background: white;
+      border: 2px solid #333;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      z-index: 1000;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    #cartPopup h3 {
+      margin-top: 0;
+    }
+
+    #cartPopup ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 20px;
+    }
+
+    #cartPopup ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    #cartPopup .close-cart-btn {
+      display: inline-block;
+      padding: 6px 12px;
+      background-color: #333;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    #overlay {
+      display: none;
+      position: fixed;
+      top:0;
+      left:0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0,0,0,0.4);
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ABC Fitness Studio</h1>
+    <img src="images/logo.png" alt="Company Logo" class="logo" />
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="custom.html">Custom Page</a></li>
+    </ul>
+  </nav>
+
+  <hr id="pageline" />
+
+  <!-- Gallery header and View Cart link $$$$$$$$$$$$$$$$$-->
+  <section class="welcome">
+    <div class="gallery-header-wrapper">
+      <h2>Gallery</h2>
+      <a href="#" class="view-cart" id="viewCartBtn">View Cart</a>
+    </div>
+  </section>
+
+  <!-- Gallery grid and  products $$$$$$$$$$$$$$$$$$$$$$$$$$$-->
+  <section class="gallery-grid">
+    <div class="product-box">
+      <img src="images/Client2_TeeShirt.png" alt="Power Hour Tee-Shirt" class="product-photo" />
+      <h3>Power Hour Tee-Shirt</h3>
+      <p>Breathable, lightweight fitness t-shirt for every workout</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="images/Client2_WaterBottle.png" alt="Water Bottle" class="product-photo" />
+      <h3>Water Bottle</h3>
+      <p>Durable BPA-free water bottle to keep you hydrated.</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="images/Client2_YogaMat.png" alt="Yoga Mat" class="product-photo" />
+      <h3>Yoga Mat</h3>
+      <p>High-quality non-slip yoga mat for your daily practice.</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="images/kickboxing.png" alt="kickboxing Class" class="product-photo" />
+      <h3>kickboxing Class</h3>
+      <p>High-energy kickboxing sessions that build strength, agility, and confidence in a fun group setting.</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="images/Client2_GroupYoga.png" alt="Yoga Group Session" class="product-photo" />
+      <h3>Yoga Group Session</h3>
+      <p>Dynamic group workouts designed to motivate, challenge, and connect members of all fitness levels.</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="images/Client2_IndividualPilates.png" alt="Private Session" class="product-photo" />
+      <h3>Private Session</h3>
+      <p>Personalized one-on-one training tailored to your goals, pace, and fitness needs.</p>
+      <button class="add-cart-button">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart popup $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$-->
+  <div id="overlay"></div>
+  <div id="cartPopup" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <h3 id="cartTitle">Your Cart</h3>
+    <ul id="cartItemsList"></ul>
+    
+    <div style="text-align: center; margin: 15px 0;">
+      <button id="clearCartBtn">Clear Cart</button>
+      <button id="processOrderBtn">Process Order</button>
+    </div>
+
+    <button class="close-cart-btn" id="closeCartBtn">Close</button>
+  </div>
+
+  <footer>
+    <p>© 2025 ABC Fitness Studio</p>
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="custom.html">Custom Page</a></li>
+      </ul>
+    </nav>
+
+    <div class="subscribe-section">
+      <form onsubmit="return true;">
+        <input type="email" id="subscribeEmail" placeholder="Enter your email" required />
+        <button type="submit" id="subscribeBtn">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+  <!-- External JS $$$$$$$$$$$$$$$$$$$$$$$$$$-->
+  <script src="script.js"></script>
+</body>
+</html>

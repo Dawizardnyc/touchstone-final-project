@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Custom Page - ABC Fitness Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header $$$$$$$$$$$$$$$$$-->
+  <header>
+    <h1>ABC Fitness Studio</h1>
+    <img src="images/logo.png" alt="Company Logo" class="logo" />
+  </header>
+
+  <!-- Navigation $$$$$$$$$$$$$$$$$$$ -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="custom.html" class="active">Custom Page</a></li>
+    </ul>
+  </nav>
+
+  <hr id="pageline" />
+
+  <!-- Spotlight Section $$$$$$$$$$$$$$$$$$$-->
+  <section class="spotlight-container">
+    <div class="spotlight-card">
+      <h3 class="spotlight-name">Personal Training</h3>
+      <p class="spotlight-description">
+        One-on-one coaching sessions tailored specifically to your fitness goals.
+      </p>
+    </div>
+
+    <div class="spotlight-card">
+      <h3 class="spotlight-name">Nutrition Coaching</h3>
+      <p class="spotlight-description">
+        Customized meal plans and guidance to complement your workout routine.
+      </p>
+    </div>
+
+    <div class="spotlight-card">
+      <h3 class="spotlight-name">Wellness Workshops</h3>
+      <p class="spotlight-description">
+        Monthly workshops focused on holistic health and lifestyle improvement.
+      </p>
+    </div>
+  </section>
+
+  <hr class="custom-divider" />
+
+  <!--  i Split Section $$$$$$$$$$$$$$$$$$$  -->
+  <section class="split-section">
+    <div class="left-side">
+      <h3>Our Community</h3>
+      <div class="community-boxes">
+        <div class="community-box">
+          <h4>Group Fitness Classes</h4>
+          <p>Engaging and motivating sessions that foster team spirit and fitness.</p>
+        </div>
+        <div class="community-box">
+          <h4>Member Events</h4>
+          <p>Monthly social and fitness challenges to keep members connected.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <h3>Upcoming Events</h3>
+      <div class="community-boxes">
+        <div class="community-box">
+          <h4>Summer Bootcamp</h4>
+          <p>Intensive 6-week outdoor training program.</p>
+        </div>
+        <div class="community-box">
+          <h4>Yoga Retreat</h4>
+          <p>Weekend getaway focused on relaxation and mindfulness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <footer>
+    <p>© 2025 ABC Fitness Studio</p>
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="custom.html">Custom Page</a></li>
+      </ul>
+    </nav>
+
+    <!--  Subscribe form with I with native browser validation $$$$$$$$$$$$$$$ -->
+    <div class="subscribe-section">
+      <form onsubmit="return true;">
+        <input type="email" id="subscribeEmail" placeholder="Enter your email" required />
+        <button type="submit" id="subscribeBtn">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
